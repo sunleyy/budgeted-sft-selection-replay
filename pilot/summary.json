@@ -1,0 +1,537 @@
+{
+ "A": {
+  "math500": {
+   "correct": 218,
+   "total": 500,
+   "unresolved": 0,
+   "accuracy": 0.436,
+   "truncation_rate": 0.364,
+   "by_subject": {
+    "Algebra": {
+     "correct": 81,
+     "total": 124,
+     "unresolved": 0,
+     "accuracy": 0.6532258064516129,
+     "truncation_rate": 0.23387096774193547
+    },
+    "Counting & Probability": {
+     "correct": 12,
+     "total": 38,
+     "unresolved": 0,
+     "accuracy": 0.3157894736842105,
+     "truncation_rate": 0.18421052631578946
+    },
+    "Geometry": {
+     "correct": 14,
+     "total": 41,
+     "unresolved": 0,
+     "accuracy": 0.34146341463414637,
+     "truncation_rate": 0.4634146341463415
+    },
+    "Intermediate Algebra": {
+     "correct": 20,
+     "total": 97,
+     "unresolved": 0,
+     "accuracy": 0.20618556701030927,
+     "truncation_rate": 0.7319587628865979
+    },
+    "Number Theory": {
+     "correct": 26,
+     "total": 62,
+     "unresolved": 0,
+     "accuracy": 0.41935483870967744,
+     "truncation_rate": 0.27419354838709675
+    },
+    "Prealgebra": {
+     "correct": 50,
+     "total": 82,
+     "unresolved": 0,
+     "accuracy": 0.6097560975609756,
+     "truncation_rate": 0.08536585365853659
+    },
+    "Precalculus": {
+     "correct": 15,
+     "total": 56,
+     "unresolved": 0,
+     "accuracy": 0.26785714285714285,
+     "truncation_rate": 0.5714285714285714
+    }
+   }
+  },
+  "gsm8k300": {
+   "correct": 159,
+   "total": 300,
+   "unresolved": 0,
+   "accuracy": 0.53,
+   "truncation_rate": 0.02,
+   "by_subject": {
+    "GSM8K": {
+     "correct": 159,
+     "total": 300,
+     "unresolved": 0,
+     "accuracy": 0.53,
+     "truncation_rate": 0.02
+    }
+   }
+  },
+  "internal": {
+   "correct": 79,
+   "total": 197,
+   "unresolved": 0,
+   "accuracy": 0.4010152284263959,
+   "truncation_rate": 0.38071065989847713,
+   "by_subject": {
+    "Algebra": {
+     "correct": 30,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.75,
+     "truncation_rate": 0.175
+    },
+    "Counting & Probability": {
+     "correct": 13,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.325,
+     "truncation_rate": 0.3
+    },
+    "Geometry": {
+     "correct": 12,
+     "total": 37,
+     "unresolved": 0,
+     "accuracy": 0.32432432432432434,
+     "truncation_rate": 0.43243243243243246
+    },
+    "Number Theory": {
+     "correct": 13,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.325,
+     "truncation_rate": 0.4
+    },
+    "Precalculus": {
+     "correct": 11,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.275,
+     "truncation_rate": 0.6
+    }
+   }
+  },
+  "internal_change_pp": {
+   "Algebra": 5.000000000000004,
+   "Counting & Probability": -7.500000000000001,
+   "Geometry": 2.7027027027027026,
+   "Number Theory": 7.500000000000001,
+   "Precalculus": 0.0
+  },
+  "training_tokens": 170409
+ },
+ "B": {
+  "math500": {
+   "correct": 207,
+   "total": 500,
+   "unresolved": 0,
+   "accuracy": 0.414,
+   "truncation_rate": 0.372,
+   "by_subject": {
+    "Algebra": {
+     "correct": 80,
+     "total": 124,
+     "unresolved": 0,
+     "accuracy": 0.6451612903225806,
+     "truncation_rate": 0.22580645161290322
+    },
+    "Counting & Probability": {
+     "correct": 11,
+     "total": 38,
+     "unresolved": 0,
+     "accuracy": 0.2894736842105263,
+     "truncation_rate": 0.2894736842105263
+    },
+    "Geometry": {
+     "correct": 15,
+     "total": 41,
+     "unresolved": 0,
+     "accuracy": 0.36585365853658536,
+     "truncation_rate": 0.4634146341463415
+    },
+    "Intermediate Algebra": {
+     "correct": 18,
+     "total": 97,
+     "unresolved": 0,
+     "accuracy": 0.18556701030927836,
+     "truncation_rate": 0.7216494845360825
+    },
+    "Number Theory": {
+     "correct": 22,
+     "total": 62,
+     "unresolved": 0,
+     "accuracy": 0.3548387096774194,
+     "truncation_rate": 0.2903225806451613
+    },
+    "Prealgebra": {
+     "correct": 50,
+     "total": 82,
+     "unresolved": 0,
+     "accuracy": 0.6097560975609756,
+     "truncation_rate": 0.036585365853658534
+    },
+    "Precalculus": {
+     "correct": 11,
+     "total": 56,
+     "unresolved": 0,
+     "accuracy": 0.19642857142857142,
+     "truncation_rate": 0.6607142857142857
+    }
+   }
+  },
+  "gsm8k300": {
+   "correct": 168,
+   "total": 300,
+   "unresolved": 0,
+   "accuracy": 0.56,
+   "truncation_rate": 0.01,
+   "by_subject": {
+    "GSM8K": {
+     "correct": 168,
+     "total": 300,
+     "unresolved": 0,
+     "accuracy": 0.56,
+     "truncation_rate": 0.01
+    }
+   }
+  },
+  "internal": {
+   "correct": 74,
+   "total": 197,
+   "unresolved": 0,
+   "accuracy": 0.3756345177664975,
+   "truncation_rate": 0.38578680203045684,
+   "by_subject": {
+    "Algebra": {
+     "correct": 27,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.675,
+     "truncation_rate": 0.225
+    },
+    "Counting & Probability": {
+     "correct": 15,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.375,
+     "truncation_rate": 0.275
+    },
+    "Geometry": {
+     "correct": 10,
+     "total": 37,
+     "unresolved": 0,
+     "accuracy": 0.2702702702702703,
+     "truncation_rate": 0.43243243243243246
+    },
+    "Number Theory": {
+     "correct": 12,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.3,
+     "truncation_rate": 0.35
+    },
+    "Precalculus": {
+     "correct": 10,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.25,
+     "truncation_rate": 0.65
+    }
+   }
+  },
+  "internal_change_pp": {
+   "Algebra": -2.499999999999991,
+   "Counting & Probability": -2.500000000000002,
+   "Geometry": -2.7027027027027026,
+   "Number Theory": 4.999999999999999,
+   "Precalculus": -2.500000000000002
+  },
+  "training_tokens": 178858
+ },
+ "C": {
+  "math500": {
+   "correct": 212,
+   "total": 500,
+   "unresolved": 0,
+   "accuracy": 0.424,
+   "truncation_rate": 0.366,
+   "by_subject": {
+    "Algebra": {
+     "correct": 81,
+     "total": 124,
+     "unresolved": 0,
+     "accuracy": 0.6532258064516129,
+     "truncation_rate": 0.22580645161290322
+    },
+    "Counting & Probability": {
+     "correct": 10,
+     "total": 38,
+     "unresolved": 0,
+     "accuracy": 0.2631578947368421,
+     "truncation_rate": 0.2631578947368421
+    },
+    "Geometry": {
+     "correct": 15,
+     "total": 41,
+     "unresolved": 0,
+     "accuracy": 0.36585365853658536,
+     "truncation_rate": 0.4878048780487805
+    },
+    "Intermediate Algebra": {
+     "correct": 17,
+     "total": 97,
+     "unresolved": 0,
+     "accuracy": 0.17525773195876287,
+     "truncation_rate": 0.711340206185567
+    },
+    "Number Theory": {
+     "correct": 22,
+     "total": 62,
+     "unresolved": 0,
+     "accuracy": 0.3548387096774194,
+     "truncation_rate": 0.2903225806451613
+    },
+    "Prealgebra": {
+     "correct": 53,
+     "total": 82,
+     "unresolved": 0,
+     "accuracy": 0.6463414634146342,
+     "truncation_rate": 0.06097560975609756
+    },
+    "Precalculus": {
+     "correct": 14,
+     "total": 56,
+     "unresolved": 0,
+     "accuracy": 0.25,
+     "truncation_rate": 0.5892857142857143
+    }
+   }
+  },
+  "gsm8k300": {
+   "correct": 164,
+   "total": 300,
+   "unresolved": 0,
+   "accuracy": 0.5466666666666666,
+   "truncation_rate": 0.023333333333333334,
+   "by_subject": {
+    "GSM8K": {
+     "correct": 164,
+     "total": 300,
+     "unresolved": 0,
+     "accuracy": 0.5466666666666666,
+     "truncation_rate": 0.023333333333333334
+    }
+   }
+  },
+  "internal": {
+   "correct": 79,
+   "total": 197,
+   "unresolved": 0,
+   "accuracy": 0.4010152284263959,
+   "truncation_rate": 0.39086294416243655,
+   "by_subject": {
+    "Algebra": {
+     "correct": 26,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.65,
+     "truncation_rate": 0.2
+    },
+    "Counting & Probability": {
+     "correct": 16,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.4,
+     "truncation_rate": 0.325
+    },
+    "Geometry": {
+     "correct": 12,
+     "total": 37,
+     "unresolved": 0,
+     "accuracy": 0.32432432432432434,
+     "truncation_rate": 0.4864864864864865
+    },
+    "Number Theory": {
+     "correct": 14,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.35,
+     "truncation_rate": 0.325
+    },
+    "Precalculus": {
+     "correct": 11,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.275,
+     "truncation_rate": 0.625
+    }
+   }
+  },
+  "internal_change_pp": {
+   "Algebra": -4.999999999999993,
+   "Counting & Probability": 0.0,
+   "Geometry": 2.7027027027027026,
+   "Number Theory": 9.999999999999998,
+   "Precalculus": 0.0
+  },
+  "training_tokens": 174084
+ },
+ "D": {
+  "math500": {
+   "correct": 207,
+   "total": 500,
+   "unresolved": 0,
+   "accuracy": 0.414,
+   "truncation_rate": 0.36,
+   "by_subject": {
+    "Algebra": {
+     "correct": 76,
+     "total": 124,
+     "unresolved": 0,
+     "accuracy": 0.6129032258064516,
+     "truncation_rate": 0.21774193548387097
+    },
+    "Counting & Probability": {
+     "correct": 13,
+     "total": 38,
+     "unresolved": 0,
+     "accuracy": 0.34210526315789475,
+     "truncation_rate": 0.2631578947368421
+    },
+    "Geometry": {
+     "correct": 16,
+     "total": 41,
+     "unresolved": 0,
+     "accuracy": 0.3902439024390244,
+     "truncation_rate": 0.34146341463414637
+    },
+    "Intermediate Algebra": {
+     "correct": 17,
+     "total": 97,
+     "unresolved": 0,
+     "accuracy": 0.17525773195876287,
+     "truncation_rate": 0.7422680412371134
+    },
+    "Number Theory": {
+     "correct": 21,
+     "total": 62,
+     "unresolved": 0,
+     "accuracy": 0.3387096774193548,
+     "truncation_rate": 0.2903225806451613
+    },
+    "Prealgebra": {
+     "correct": 50,
+     "total": 82,
+     "unresolved": 0,
+     "accuracy": 0.6097560975609756,
+     "truncation_rate": 0.08536585365853659
+    },
+    "Precalculus": {
+     "correct": 14,
+     "total": 56,
+     "unresolved": 0,
+     "accuracy": 0.25,
+     "truncation_rate": 0.5714285714285714
+    }
+   }
+  },
+  "gsm8k300": {
+   "correct": 162,
+   "total": 300,
+   "unresolved": 0,
+   "accuracy": 0.54,
+   "truncation_rate": 0.02666666666666667,
+   "by_subject": {
+    "GSM8K": {
+     "correct": 162,
+     "total": 300,
+     "unresolved": 0,
+     "accuracy": 0.54,
+     "truncation_rate": 0.02666666666666667
+    }
+   }
+  },
+  "internal": {
+   "correct": 76,
+   "total": 197,
+   "unresolved": 0,
+   "accuracy": 0.38578680203045684,
+   "truncation_rate": 0.38071065989847713,
+   "by_subject": {
+    "Algebra": {
+     "correct": 26,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.65,
+     "truncation_rate": 0.225
+    },
+    "Counting & Probability": {
+     "correct": 13,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.325,
+     "truncation_rate": 0.275
+    },
+    "Geometry": {
+     "correct": 12,
+     "total": 37,
+     "unresolved": 0,
+     "accuracy": 0.32432432432432434,
+     "truncation_rate": 0.4594594594594595
+    },
+    "Number Theory": {
+     "correct": 12,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.3,
+     "truncation_rate": 0.375
+    },
+    "Precalculus": {
+     "correct": 13,
+     "total": 40,
+     "unresolved": 0,
+     "accuracy": 0.325,
+     "truncation_rate": 0.575
+    }
+   }
+  },
+  "internal_change_pp": {
+   "Algebra": -4.999999999999993,
+   "Counting & Probability": -7.500000000000001,
+   "Geometry": 2.7027027027027026,
+   "Number Theory": 4.999999999999999,
+   "Precalculus": 4.999999999999999
+  },
+  "training_tokens": 180835
+ },
+ "comparisons_pp": {
+  "math500": {
+   "B-A": -2.200000000000003,
+   "C-A": -1.2000000000000028,
+   "D-B": 0.0,
+   "D-C": -1.0,
+   "interaction": 1.2000000000000028
+  },
+  "gsm8k300": {
+   "B-A": 3.000000000000007,
+   "C-A": 1.6666666666666643,
+   "D-B": -2.000000000000007,
+   "D-C": -0.6666666666666643,
+   "interaction": -3.6666666666666714
+  },
+  "internal": {
+   "B-A": -2.53807106598984,
+   "C-A": 0.0,
+   "D-B": 1.015228426395936,
+   "D-C": -1.5228426395939039,
+   "interaction": 1.015228426395936
+  }
+ }
+}

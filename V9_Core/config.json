@@ -1,0 +1,75 @@
+{
+  "version": "Team116-V9",
+  "seeds": [
+    42,
+    123
+  ],
+  "methods": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "R"
+  ],
+  "extras": [
+    "L",
+    "J"
+  ],
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "stages": [
+    98,
+    98,
+    98,
+    98,
+    98
+  ],
+  "replay_slots": [
+    0,
+    20,
+    20,
+    20,
+    20
+  ],
+  "lr": 1e-05,
+  "microbatch": 1,
+  "accumulation": 8,
+  "optimizer": "AdamW",
+  "clip": 1,
+  "weight_decay": 0.01,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "dropout": 0,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "thinking": false,
+  "dtype": "float16",
+  "max_train": 1024,
+  "max_new_tokens": 1024,
+  "monitor_batch": 35,
+  "eval_batch": 24,
+  "pass_n": 4,
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 0,
+  "uniform": 0.25,
+  "update_after": [
+    196,
+    392
+  ],
+  "time_min_ratio": 0.95,
+  "stage_lr": [
+    1e-05,
+    1e-05,
+    1e-05,
+    1e-05,
+    5e-06
+  ],
+  "forget_shrinkage": 4,
+  "review_mix_cap": 0.75
+}
