@@ -1,0 +1,26 @@
+# Local and generated work
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+.env*
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.cache/
+*.zip
+*.tmp
+*.pt
+*.safetensors
+*.log
+*.parquet
+V9_Core/data/
+V9_Core/runs/
+V9_Pass/status.json
+pilot/models/
+pilot/results*/

@@ -1,0 +1,110 @@
+{
+ "M4-M3_42_new": {
+  "uses": 294,
+  "same_position": 111,
+  "multiset_overlap": 247,
+  "distinct_overlap": 247
+ },
+ "M6-M5_42_new": {
+  "uses": 234,
+  "same_position": 234,
+  "multiset_overlap": 234,
+  "distinct_overlap": 234
+ },
+ "M6-M5_42_replay": {
+  "uses": 60,
+  "same_position": 10,
+  "multiset_overlap": 49,
+  "distinct_overlap": 47
+ },
+ "M7-M6_42_new": {
+  "uses": 234,
+  "same_position": 84,
+  "multiset_overlap": 186,
+  "distinct_overlap": 186
+ },
+ "M7-M6_42_replay": {
+  "uses": 60,
+  "same_position": 29,
+  "multiset_overlap": 53,
+  "distinct_overlap": 48
+ },
+ "M7-R_42_new": {
+  "uses": 234,
+  "same_position": 194,
+  "multiset_overlap": 213,
+  "distinct_overlap": 213
+ },
+ "M7-R_42_replay": {
+  "uses": 60,
+  "same_position": 7,
+  "multiset_overlap": 47,
+  "distinct_overlap": 45
+ },
+ "R-M5_42_new": {
+  "uses": 234,
+  "same_position": 83,
+  "multiset_overlap": 197,
+  "distinct_overlap": 197
+ },
+ "R-M5_42_replay": {
+  "uses": 60,
+  "same_position": 54,
+  "multiset_overlap": 55,
+  "distinct_overlap": 52
+ },
+ "M4-M3_123_new": {
+  "uses": 294,
+  "same_position": 71,
+  "multiset_overlap": 239,
+  "distinct_overlap": 239
+ },
+ "M6-M5_123_new": {
+  "uses": 234,
+  "same_position": 234,
+  "multiset_overlap": 234,
+  "distinct_overlap": 234
+ },
+ "M6-M5_123_replay": {
+  "uses": 60,
+  "same_position": 8,
+  "multiset_overlap": 48,
+  "distinct_overlap": 46
+ },
+ "M7-M6_123_new": {
+  "uses": 234,
+  "same_position": 132,
+  "multiset_overlap": 208,
+  "distinct_overlap": 208
+ },
+ "M7-M6_123_replay": {
+  "uses": 60,
+  "same_position": 35,
+  "multiset_overlap": 54,
+  "distinct_overlap": 50
+ },
+ "M7-R_123_new": {
+  "uses": 234,
+  "same_position": 209,
+  "multiset_overlap": 222,
+  "distinct_overlap": 222
+ },
+ "M7-R_123_replay": {
+  "uses": 60,
+  "same_position": 10,
+  "multiset_overlap": 49,
+  "distinct_overlap": 47
+ },
+ "R-M5_123_new": {
+  "uses": 234,
+  "same_position": 133,
+  "multiset_overlap": 209,
+  "distinct_overlap": 209
+ },
+ "R-M5_123_replay": {
+  "uses": 60,
+  "same_position": 58,
+  "multiset_overlap": 58,
+  "distinct_overlap": 56
+ }
+}
